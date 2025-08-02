@@ -1,0 +1,9 @@
+class student :
+  grade = 10
+  name = "Livingstone"
+
+  def intro(self):
+   print("Hello my name is ",self.name)
+   print("I am in grade",self. grade)
+ob=student()
+ob.intro()
